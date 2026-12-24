@@ -162,3 +162,7 @@ All traffic is over TLS either way.
 ## Contact
 
 booogado@gmail.com
+
+---
+
+Built by [Mohamed Gado](https://www.mohamedgado.com).
